@@ -1,0 +1,171 @@
+ 
+
+#fstScreen{
+    margin-left:35% ;
+    margin-top: 50px;
+    height: 350px;
+    width: 500px;
+    background: #F8F0E3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#name{
+    padding: 10px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+#gameBtn{
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: blue;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+
+#errorMassage{
+
+    padding: 10px 100px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: red;
+    margin-top: 20px;
+    text-align: center;
+   
+}
+
+#errorMassage[disabled] {
+border: 1px solid #999999;
+background-color: #cccccc;
+color: #666666;
+}
+
+/*  */
+
+ 
+
+#secondScreen{
+    margin-left:35% ;
+    margin-top: 100px;
+    height: 350px;
+    width: 500px;
+    background: #F8F0E3;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#number{
+    padding: 10px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+#playBtn{
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: blue;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+
+#errorMassages{
+
+    padding: 10px 100px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: red;
+    margin-top: 20px;
+    text-align: center;
+   
+}
+
+#errorMassages[disabled] {
+border: 1px solid #999999;
+background-color: #cccccc;
+color: #666666;
+}
+
+/*  */
+
+#thirdScreen{
+    margin-left:35% ;
+    margin-top: 100px;
+    height: 350px;
+    width: 500px;
+    background: #F8F0E3;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#playerTwoName{
+    padding: 10px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+#playBtnTwo{
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: blue;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+
+/*  */
+
+#fourthScreen{
+    margin-left:35% ;
+    margin-top: 100px;
+    height: 350px;
+    width: 500px;
+    background: #F8F0E3;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#secondPlayerNumber{
+    padding: 10px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+#playBtnThree{
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: blue;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+
+#winMassages{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 50px;
+}
